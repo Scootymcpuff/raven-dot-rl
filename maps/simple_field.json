@@ -1,0 +1,12 @@
+{
+  "size": 100.0,
+  "resolution": 0.5,
+  "field_type": "open",
+  "boundary_padding": 5.0,
+  "obstacles": [
+    {"x": 20.0, "y": 15.0, "radius": 3.0},
+    {"x": -25.0, "y": -30.0, "radius": 4.0},
+    {"x": 35.0, "y": -20.0, "radius": 2.5}
+  ],
+  "description": "Simple open field with a few rock obstacles"
+}

@@ -1,0 +1,21 @@
+{
+  "size": 150.0,
+  "resolution": 0.5,
+  "field_type": "row_crop",
+  "boundary_padding": 5.0,
+  "row_spacing": 0.76,
+  "row_length": 140.0,
+  "num_rows": 100,
+  "row_orientation": 0.0,
+  "obstacles": [
+    {"x": 40.0, "y": 25.0, "radius": 5.0, "type": "tree"},
+    {"x": -50.0, "y": -40.0, "radius": 3.0, "type": "rock"},
+    {"x": 30.0, "y": -55.0, "radius": 4.0, "type": "wet_area"},
+    {"x": -30.0, "y": 45.0, "radius": 2.0, "type": "rock"},
+    {"x": 60.0, "y": 0.0, "radius": 3.5, "type": "tree"}
+  ],
+  "no_go_zones": [
+    {"x_min": 25.0, "x_max": 35.0, "y_min": -60.0, "y_max": -50.0, "reason": "wet_area"}
+  ],
+  "description": "Large row-crop field with corn spacing (76cm), includes trees, rocks, and a wet area"
+}
